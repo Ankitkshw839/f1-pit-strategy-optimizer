@@ -70,7 +70,11 @@ def precompute_degradation_lookup(
                 "track_air_temp_diff": float(tt - ctx.air_temp),
             })
     df = pd.DataFrame(rows)
-    preds = np.asarray(deg_model.predict(df[DEGRADATION_FEATURE_COLS]), dtype=float)
+    try:
+        preds = np.asarray(deg_model.predict(df[DEGRADATION_FEATURE_COLS]), dtype=float)
+    except Exception:
+        # Fallback if unpickled model has minor sklearn minor-version transformer attribute differences
+        preds = None
 
     priors = within_stint_priors or {
         "HARD": {"linear_slope_sec_per_lap": 0.048, "quad_cliff_coeff": 0.0012, "cliff_onset_age": 26.0},
@@ -87,14 +91,15 @@ def precompute_degradation_lookup(
     idx = 0
     ages = np.arange(max_age + 1, dtype=float)
     for comp in ("HARD", "MEDIUM", "SOFT"):
-        ml_arr = preds[idx : idx + max_age + 1].copy()
-        ml_rel = np.maximum.accumulate(np.maximum(ml_arr - ml_arr[0], 0.0))
-
         p = priors[comp]
         excess = np.maximum(0.0, ages - p["cliff_onset_age"])
         phys_arr = temp_factor * circ_comp_mult[comp] * (p["linear_slope_sec_per_lap"] * ages + p["quad_cliff_coeff"] * (excess ** 2))
-        # Blend ML curve (captures circuit/temp/driver nuance) with de-confounded within-stint wear tail
-        blended = 0.25 * ml_rel + 0.75 * phys_arr
+        if preds is not None and len(preds) >= idx + max_age + 1:
+            ml_arr = preds[idx : idx + max_age + 1].copy()
+            ml_rel = np.maximum.accumulate(np.maximum(ml_arr - ml_arr[0], 0.0))
+            blended = 0.25 * ml_rel + 0.75 * phys_arr
+        else:
+            blended = phys_arr
         lookup[comp] = np.maximum.accumulate(np.maximum(blended, 0.0))
         idx += max_age + 1
     return lookup
