@@ -1,0 +1,23 @@
+simulation:
+  dev_n_sims: 1000
+  final_n_sims: 10000
+  use_common_random_numbers: true
+  base_seed: 42
+  fuel_burn_sec_per_lap: 0.055
+  fuel_load_total_kg: 100.0
+  safety_car_pit_discount_ratio: 0.48
+  vsc_pit_discount_ratio: 0.65
+  sc_lap_time_multiplier: 1.38
+  vsc_lap_time_multiplier: 1.24
+  sc_duration_laps_min: 3
+  sc_duration_laps_max: 6
+  vsc_duration_laps_min: 2
+  vsc_duration_laps_max: 4
+  traffic_penalty_sec_per_overtake: 0.35
+
+optimization:
+  default_stop_counts: [1, 2, 3]
+  qatar_2026_stop_counts: [2, 3]
+  pit_lap_grid_step_exhaustive: 1
+  pit_lap_grid_step_coarse: 2
+  risk_aversion_lambda: 0.25

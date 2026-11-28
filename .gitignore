@@ -1,0 +1,27 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Secrets & Environment
+.env
+
+# Large Data & Caches (kept locally on D:)
+data/raw/
+data/interim/
+data/processed/
+artifacts/models/*.pkl
+artifacts/models/*.cbm
+artifacts/models/*.json
+artifacts/models/*.joblib
+*.parquet
+*.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

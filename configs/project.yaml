@@ -1,0 +1,23 @@
+project:
+  name: "F1 Intelligent Pit-Stop Strategy Optimizer"
+  root_dir: "D:/F1-Pit-Strategy-Optimizer"
+  seed: 42
+  n_jobs: 8
+
+paths:
+  raw_data: "D:/F1-Pit-Strategy-Optimizer/data/raw"
+  interim_data: "D:/F1-Pit-Strategy-Optimizer/data/interim"
+  processed_data: "D:/F1-Pit-Strategy-Optimizer/data/processed"
+  external_data: "D:/F1-Pit-Strategy-Optimizer/data/external"
+  metadata: "D:/F1-Pit-Strategy-Optimizer/data/metadata"
+  artifacts_models: "D:/F1-Pit-Strategy-Optimizer/artifacts/models"
+  artifacts_metrics: "D:/F1-Pit-Strategy-Optimizer/artifacts/metrics"
+  artifacts_plots: "D:/F1-Pit-Strategy-Optimizer/artifacts/plots"
+  artifacts_reports: "D:/F1-Pit-Strategy-Optimizer/artifacts/reports"
+  fastf1_cache: "D:/F1-Pit-Strategy-Optimizer/data/raw/fastf1_cache"
+  openf1_cache: "D:/F1-Pit-Strategy-Optimizer/data/raw/openf1_cache"
+  jolpica_cache: "D:/F1-Pit-Strategy-Optimizer/data/raw/jolpica_cache"
+
+logging:
+  level: "INFO"
+  log_file: "D:/F1-Pit-Strategy-Optimizer/artifacts/optimizer.log"

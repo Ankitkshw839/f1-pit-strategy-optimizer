@@ -1,0 +1,54 @@
+degradation:
+  candidates:
+    - linear_regression
+    - polynomial_ridge
+    - ridge_regression
+    - random_forest
+    - xgboost
+    - catboost
+    - lightgbm
+    - spline_gam_ridge
+  cv_folds: 5
+  early_stopping_rounds: 50
+
+lap_time:
+  candidates:
+    - rolling_median_baseline
+    - linear_regression
+    - ridge_regression
+    - random_forest
+    - extra_trees
+    - xgboost
+    - catboost
+    - lightgbm
+  horizons: [1, 3, 5, 15]
+  early_stopping_rounds: 50
+
+pit_loss:
+  candidates:
+    - circuit_empirical_median
+    - ridge_regression
+    - random_forest
+    - gradient_boosting
+
+safety_car:
+  candidates:
+    - circuit_historical_prior
+    - logistic_regression
+    - random_forest
+    - gradient_boosting
+  small_sample_smoothing_alpha: 1.0
+
+season_experiments:
+  - name: "recent_2024_2025"
+    train_years: [2024, 2025]
+    weighting: "uniform"
+  - name: "all_openf1_2023_2025"
+    train_years: [2023, 2024, 2025]
+    weighting: "uniform"
+  - name: "recency_weighted_2023_2026"
+    train_years: [2023, 2024, 2025, 2026]
+    weighting: "recency"
+  - name: "current_gen_2026_only"
+    train_years: [2026]
+    weighting: "uniform"

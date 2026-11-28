@@ -1,0 +1,38 @@
+openf1:
+  base_url: "https://api.openf1.org/v1"
+  timeout_seconds: 30
+  max_retries: 7
+  rate_limit_delay_seconds: 0.65
+  available_years: [2023, 2024, 2025, 2026]
+  endpoints:
+    - sessions
+    - drivers
+    - laps
+    - stints
+    - pit
+    - weather
+    - race_control
+    - position
+    - session_result
+    - starting_grid
+
+jolpica:
+  base_url: "https://api.jolpi.ca/ergast/f1"
+  timeout_seconds: 30
+  max_retries: 4
+  rate_limit_delay_seconds: 0.45
+  historical_years: [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+
+fastf1:
+  enabled_if_authenticated: true
+  cache_dir: "D:/F1-Pit-Strategy-Optimizer/data/raw/fastf1_cache"
+
+seasons:
+  historical_comparison_years: [2018, 2019, 2020, 2021, 2022]
+  ground_effect_era_years: [2023, 2024, 2025]
+  current_gen_2026_year: 2026
+  recency_weights:
+    2023: 0.45
+    2024: 0.70
+    2025: 0.90
+    2026: 1.50

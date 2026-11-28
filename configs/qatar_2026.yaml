@@ -1,0 +1,60 @@
+event:
+  season: 2026
+  round: 22
+  name: "Qatar Grand Prix"
+  circuit_name: "Lusail International Circuit"
+  circuit_short_name: "Lusail"
+  circuit_id: "losail"
+  country: "Qatar"
+  race_date: "2026-11-29"
+  race_start_utc: "2026-11-29T16:00:00Z"
+  race_distance_laps: 57
+  lap_length_km: 5.419
+  pit_lane_speed_limit_kmh: 80
+  meeting_key: 1301
+  sessions:
+    FP1:
+      session_key: 11421
+      date_start: "2026-11-27T13:30:00+00:00"
+    FP2:
+      session_key: 11422
+      date_start: "2026-11-27T17:00:00+00:00"
+    FP3:
+      session_key: 11423
+      date_start: "2026-11-28T14:30:00+00:00"
+    Qualifying:
+      session_key: 11424
+      date_start: "2026-11-28T18:00:00+00:00"
+    Race:
+      session_key: 11428
+      date_start: "2026-11-29T16:00:00+00:00"
+
+tyre_regulations:
+  compounds:
+    HARD: "C1"
+    MEDIUM: "C2"
+    SOFT: "C3"
+  max_laps_per_set: 27
+  max_laps_is_cumulative_across_sessions: true
+  counts_safety_car_and_vsc_laps: true
+  excludes_reconnaissance_formation_post_chequered: true
+  incomplete_started_lap_counts_as_one: true
+  mandatory_min_pit_stops: 2
+  mandatory_distinct_dry_compounds: 2
+  min_stint_laps: 1
+  min_front_pressure_psi: 29.0
+  min_rear_pressure_psi: 27.5
+  standard_weekend_dry_allocation:
+    HARD: 2
+    MEDIUM: 3
+    SOFT: 8
+
+weather_prior:
+  # Derived from official 2026-11-29 Lusail evening race forecast & FP1/FP2 observed conditions
+  rain_probability: 0.01
+  air_temp_c_mean: 24.0
+  air_temp_c_std: 1.2
+  track_temp_c_start_mean: 29.5
+  track_temp_c_end_mean: 26.5
+  track_temp_c_std: 1.8
+  humidity_pct_mean: 65.0
