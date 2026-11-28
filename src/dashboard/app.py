@@ -197,46 +197,69 @@ if not q_drv_df.empty and selected_driver in q_drv_df["driver"].values:
     pace_offset = float(r0["rel_pace_offset_s"])
     team_name = str(r0["team"])
 
-ctx = RaceContext(
-    event_name="2026 Qatar Grand Prix",
-    circuit_name="Lusail",
+@st.cache_data(show_spinner="Optimizing strategies with Monte Carlo simulation...")
+def run_cached_optimization(
+    driver_code: str,
+    team_name: str,
+    pace_offset: float,
+    scenario_choice: str,
+    track_temp: float,
+    sc_override: float,
+    n_sims: int,
+    decision_lap: int,
+):
+    ctx = RaceContext(
+        event_name="2026 Qatar Grand Prix",
+        circuit_name="Lusail",
+        driver_code=driver_code,
+        team_name=team_name,
+        total_laps=57,
+        base_fuel_corrected_pace_sec=83.2 + pace_offset,
+        green_pit_loss_sec=pit_prof["green_net_pit_loss_sec"],
+        sc_pit_loss_sec=pit_prof["sc_net_pit_loss_sec"],
+        vsc_pit_loss_sec=pit_prof["vsc_net_pit_loss_sec"],
+        pit_loss_std_sec=pit_prof["net_loss_std_sec"],
+        track_temp_start=track_temp,
+        track_temp_end=track_temp - 2.5,
+        air_temp=24.0,
+        humidity=65.0,
+        sc_prob=sc_override,
+        vsc_prob=0.25,
+        rain_prob=0.01,
+        is_2026_gen=1,
+    )
+    constraints = build_qatar_2026_constraints(q_cfg)
+    sets = build_tyre_availability_scenarios(27)[scenario_choice]
+    opt_res = optimize_strategies(
+        ctx=ctx,
+        constraints=constraints,
+        available_sets=sets,
+        deg_model=deg_model,
+        uncertainty_bundle=unc_bundle,
+        stop_counts=(2, 3),
+        pit_lap_step=2,
+        n_sims=n_sims,
+        top_k_mc=20,
+        seed=42,
+        start_lap=decision_lap,
+        current_stint_compound="MEDIUM" if decision_lap > 1 else None,
+        current_stint_prior_laps=max(0, decision_lap - 1),
+        already_used_compounds={"MEDIUM"} if decision_lap > 1 else None,
+    )
+    rec = format_recommendation_summary(opt_res, ctx)
+    return ctx, opt_res, rec
+
+
+ctx, opt_res, rec = run_cached_optimization(
     driver_code=selected_driver,
     team_name=team_name,
-    total_laps=57,
-    base_fuel_corrected_pace_sec=83.2 + pace_offset,
-    green_pit_loss_sec=pit_prof["green_net_pit_loss_sec"],
-    sc_pit_loss_sec=pit_prof["sc_net_pit_loss_sec"],
-    vsc_pit_loss_sec=pit_prof["vsc_net_pit_loss_sec"],
-    pit_loss_std_sec=pit_prof["net_loss_std_sec"],
-    track_temp_start=track_temp,
-    track_temp_end=track_temp - 2.5,
-    air_temp=24.0,
-    humidity=65.0,
-    sc_prob=sc_override,
-    vsc_prob=0.25,
-    rain_prob=0.01,
-    is_2026_gen=1,
-)
-constraints = build_qatar_2026_constraints(q_cfg)
-sets = build_tyre_availability_scenarios(27)[scenario_choice]
-
-opt_res = optimize_strategies(
-    ctx=ctx,
-    constraints=constraints,
-    available_sets=sets,
-    deg_model=deg_model,
-    uncertainty_bundle=unc_bundle,
-    stop_counts=(2, 3),
-    pit_lap_step=2,
+    pace_offset=pace_offset,
+    scenario_choice=scenario_choice,
+    track_temp=track_temp,
+    sc_override=sc_override,
     n_sims=n_sims,
-    top_k_mc=25,
-    seed=42,
-    start_lap=decision_lap,
-    current_stint_compound="MEDIUM" if decision_lap > 1 else None,
-    current_stint_prior_laps=max(0, decision_lap - 1),
-    already_used_compounds={"MEDIUM"} if decision_lap > 1 else None,
+    decision_lap=decision_lap,
 )
-rec = format_recommendation_summary(opt_res, ctx)
 
 best = rec["best"]
 short_comps = " → ".join(c.strip()[0] for c in str(best["compounds"]).split("->"))
