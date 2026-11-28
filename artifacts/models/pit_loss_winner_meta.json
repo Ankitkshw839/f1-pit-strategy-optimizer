@@ -1,0 +1,15 @@
+{
+  "model_name": "circuit_empirical_median",
+  "lusail_profile": {
+    "circuit": "Lusail",
+    "stationary_stop_sec": 2.75,
+    "pit_lane_transit_sec": 25.8215,
+    "total_pit_lane_duration_sec": 28.5715,
+    "green_net_pit_loss_sec": 26.98899999999999,
+    "vsc_net_pit_loss_sec": 17.542849999999994,
+    "sc_net_pit_loss_sec": 12.954719999999995,
+    "net_loss_std_sec": 3.1696058192385177
+  },
+  "saved_at_utc": "20261128T094844Z",
+  "versioned_path": "D:\\F1-Pit-Strategy-Optimizer\\artifacts\\models\\versions\\pit_loss_winner_20261128T094844Z.joblib"
+}

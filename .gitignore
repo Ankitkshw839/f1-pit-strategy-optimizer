@@ -9,16 +9,15 @@ __pycache__/
 # Secrets & Environment
 .env
 
-# Large Data & Caches (kept locally on D:)
-data/raw/
+# Large raw caches and intermediate tables (kept local)
+data/raw/fastf1_cache/
+data/raw/openf1_cache/
+data/raw/jolpica_cache/
+data/raw/api_cache/
 data/interim/
 data/processed/
-artifacts/models/*.pkl
-artifacts/models/*.cbm
-artifacts/models/*.json
-artifacts/models/*.joblib
-*.parquet
-*.csv
+artifacts/optimizer.log
+artifacts/models/versions/
 
 # OS / IDE
 .DS_Store

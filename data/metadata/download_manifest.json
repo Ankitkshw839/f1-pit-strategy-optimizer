@@ -1,0 +1,110 @@
+{
+  "acquired_at_utc": "2026-11-28T09:17:02.607241+00:00",
+  "openf1_api_calls_downloaded": 0,
+  "openf1_api_calls_cached": 810,
+  "openf1_skipped_future": 4,
+  "openf1_empty_sessions": [
+    {
+      "season": 2023,
+      "session_key": 9086,
+      "country_name": "Italy",
+      "circuit_short_name": "Imola",
+      "session_name": "Race"
+    },
+    {
+      "season": 2026,
+      "session_key": 11261,
+      "country_name": "Bahrain",
+      "circuit_short_name": "Sakhir",
+      "session_name": "Race"
+    },
+    {
+      "season": 2026,
+      "session_key": 11269,
+      "country_name": "Saudi Arabia",
+      "circuit_short_name": "Jeddah",
+      "session_name": "Race"
+    }
+  ],
+  "table_row_counts": {
+    "openf1_sessions": 495,
+    "openf1_laps": 106980,
+    "openf1_stints": 6158,
+    "openf1_pit": 3991,
+    "openf1_weather": 15520,
+    "openf1_race_control": 10639,
+    "openf1_drivers": 2083,
+    "openf1_results": 2083,
+    "openf1_positions": 54422
+  },
+  "jolpica_row_counts": {
+    "schedules": 196,
+    "results": 3920,
+    "qualifying": 3912,
+    "pitstops": 5020
+  },
+  "qatar_2026_availability": {
+    "checked_at_utc": "2026-11-28T09:17:02.607241+00:00",
+    "meeting_key": 1301,
+    "sessions": {
+      "FP1": {
+        "session_key": 11421,
+        "status": "available",
+        "scheduled_start_utc": "2026-11-27T13:30:00+00:00",
+        "drivers_count": 22,
+        "laps_count": 591,
+        "stints_count": 114,
+        "weather_count": 82,
+        "race_control_count": 49,
+        "endpoint_statuses": {
+          "laps": "downloaded",
+          "drivers": "downloaded",
+          "stints": "downloaded",
+          "pit": "downloaded",
+          "weather": "downloaded",
+          "race_control": "downloaded"
+        }
+      },
+      "FP2": {
+        "session_key": 11422,
+        "status": "available",
+        "scheduled_start_utc": "2026-11-27T17:00:00+00:00",
+        "drivers_count": 22,
+        "laps_count": 632,
+        "stints_count": 120,
+        "weather_count": 97,
+        "race_control_count": 89,
+        "endpoint_statuses": {
+          "laps": "downloaded",
+          "drivers": "downloaded",
+          "stints": "downloaded",
+          "pit": "downloaded",
+          "weather": "downloaded",
+          "race_control": "downloaded"
+        }
+      },
+      "FP3": {
+        "session_key": 11423,
+        "status": "not_started",
+        "scheduled_start_utc": "2026-11-28T14:30:00+00:00",
+        "laps_count": 0
+      },
+      "Qualifying": {
+        "session_key": 11424,
+        "status": "not_started",
+        "scheduled_start_utc": "2026-11-28T18:00:00+00:00",
+        "laps_count": 0
+      },
+      "Race": {
+        "session_key": 11428,
+        "status": "not_started",
+        "scheduled_start_utc": "2026-11-29T16:00:00+00:00",
+        "laps_count": 0
+      }
+    }
+  },
+  "fastf1_status": {
+    "has_credentials": false,
+    "fastf1_2026_events": 23
+  }
+}

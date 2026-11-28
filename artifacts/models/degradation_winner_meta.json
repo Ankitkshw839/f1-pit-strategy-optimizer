@@ -1,0 +1,34 @@
+{
+  "model_name": "lightgbm",
+  "test_metrics": {
+    "model": "lightgbm",
+    "train_rmse": 0.9305925512875334,
+    "val_rmse": 1.6083537275568665,
+    "test_mae": 1.3331268696071468,
+    "test_rmse": 2.262641242921691,
+    "test_r2": 0.08217115136953557,
+    "test_medae": 0.7570185144959675,
+    "overfit_gap_rmse": 1.3320486916341578,
+    "train_time_s": 0.4707665999994788,
+    "inference_ms_per_1k": 3.4160111856887685
+  },
+  "within_stint_priors": {
+    "HARD": {
+      "linear_slope_sec_per_lap": 0.0715370062695894,
+      "quad_cliff_coeff": 0.0012,
+      "cliff_onset_age": 26.0
+    },
+    "MEDIUM": {
+      "linear_slope_sec_per_lap": 0.08847802742702916,
+      "quad_cliff_coeff": 0.0025,
+      "cliff_onset_age": 19.0
+    },
+    "SOFT": {
+      "linear_slope_sec_per_lap": 0.11435547619047469,
+      "quad_cliff_coeff": 0.0065,
+      "cliff_onset_age": 13.0
+    }
+  },
+  "saved_at_utc": "20261128T094844Z",
+  "versioned_path": "D:\\F1-Pit-Strategy-Optimizer\\artifacts\\models\\versions\\degradation_winner_20261128T094844Z.joblib"
+}

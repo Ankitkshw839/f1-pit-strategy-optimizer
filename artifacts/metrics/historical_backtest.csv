@@ -1,0 +1,5 @@
+season,circuit,driver,race_laps,actual_strategy,baseline_strategy,recommended_strategy,actual_race_time_s,sim_actual_time_s,sim_time_error_s,sim_baseline_time_s,opt_expected_time_s,stop_count_match
+2026,Baku,ANT,51,"2-stop (M -> S -> S) @ L[30,36]",1-stop (M -> H) @ L[25],1-stop (H -> M) @ L[29],5897.12,5614.41,-282.7,5599.36,5755.78,0
+2026,Singapore,ANT,62,"2-stop (S -> M -> S) @ L[23,39]",1-stop (M -> H) @ L[31],1-stop (H -> M) @ L[35],6145.74,6125.26,-20.48,6105.6,6207.3,0
+2026,Austin,ANT,56,1-stop (M -> H) @ L[24],1-stop (M -> H) @ L[28],1-stop (M -> H) @ L[26],5717.11,5654.38,-62.73,5655.11,5762.53,1
+2026,Mexico City,ALB,71,"4-stop (S -> S -> M -> S -> S) @ L[18,41,44,45]",1-stop (M -> H) @ L[35],"2-stop (M -> M -> H) @ L[23,44]",8456.69,5956.12,-2500.57,5904.26,6012.38,0

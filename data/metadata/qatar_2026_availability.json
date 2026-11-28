@@ -1,0 +1,60 @@
+{
+  "checked_at_utc": "2026-11-28T09:53:31.888347+00:00",
+  "meeting_key": 1301,
+  "sessions": {
+    "FP1": {
+      "session_key": 11421,
+      "status": "available",
+      "scheduled_start_utc": "2026-11-27T13:30:00+00:00",
+      "drivers_count": 22,
+      "laps_count": 591,
+      "stints_count": 114,
+      "weather_count": 82,
+      "race_control_count": 49,
+      "endpoint_statuses": {
+        "laps": "cached",
+        "drivers": "cached",
+        "stints": "cached",
+        "pit": "cached",
+        "weather": "cached",
+        "race_control": "cached"
+      }
+    },
+    "FP2": {
+      "session_key": 11422,
+      "status": "available",
+      "scheduled_start_utc": "2026-11-27T17:00:00+00:00",
+      "drivers_count": 22,
+      "laps_count": 632,
+      "stints_count": 120,
+      "weather_count": 97,
+      "race_control_count": 89,
+      "endpoint_statuses": {
+        "laps": "cached",
+        "drivers": "cached",
+        "stints": "cached",
+        "pit": "cached",
+        "weather": "cached",
+        "race_control": "cached"
+      }
+    },
+    "FP3": {
+      "session_key": 11423,
+      "status": "not_started",
+      "scheduled_start_utc": "2026-11-28T14:30:00+00:00",
+      "laps_count": 0
+    },
+    "Qualifying": {
+      "session_key": 11424,
+      "status": "not_started",
+      "scheduled_start_utc": "2026-11-28T18:00:00+00:00",
+      "laps_count": 0
+    },
+    "Race": {
+      "session_key": 11428,
+      "status": "not_started",
+      "scheduled_start_utc": "2026-11-29T16:00:00+00:00",
+      "laps_count": 0
+    }
+  }
+}

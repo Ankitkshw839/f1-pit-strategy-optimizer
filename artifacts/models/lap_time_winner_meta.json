@@ -1,0 +1,17 @@
+{
+  "model_name": "catboost",
+  "test_metrics": {
+    "model": "catboost",
+    "train_mae": 1.0379366612254792,
+    "val_mae": 1.2965488587984848,
+    "test_mae": 1.9991224779969468,
+    "test_rmse": 4.075187792273485,
+    "test_r2": 0.8998899300635941,
+    "test_medae": 0.8436247942823911,
+    "overfit_gap_mae": 0.9611858167714675,
+    "train_time_s": 2.063179399996443,
+    "inference_ms_per_1k": 2.2429028133001006
+  },
+  "saved_at_utc": "20261128T094844Z",
+  "versioned_path": "D:\\F1-Pit-Strategy-Optimizer\\artifacts\\models\\versions\\lap_time_winner_20261128T094844Z.joblib"
+}

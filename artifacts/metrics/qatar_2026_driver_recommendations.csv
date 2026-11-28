@@ -1,0 +1,11 @@
+driver,team,rel_pace_offset_s,recommended_strategy,pit_laps,compounds,stint_lengths,expected_time_min,adv_over_2nd_s,win_prob_pct,conservative_alt,aggressive_alt
+ANT,Mercedes,-1.2,"2-stop (H -> H -> M) @ L[17,37]","[17, 37]",HARD -> HARD -> MEDIUM,"[17, 20, 20]",84.629,0.004,7.89,"2-stop (H -> M -> H) @ L[19,39]","2-stop (H -> H -> M) @ L[19,37]"
+RUS,Mercedes,-1.2,"2-stop (H -> H -> M) @ L[17,37]","[17, 37]",HARD -> HARD -> MEDIUM,"[17, 20, 20]",84.629,0.004,7.89,"2-stop (H -> M -> H) @ L[19,39]","2-stop (H -> H -> M) @ L[19,37]"
+VER,Red Bull Racing,-1.153,"2-stop (H -> H -> M) @ L[17,37]","[17, 37]",HARD -> HARD -> MEDIUM,"[17, 20, 20]",84.675,0.004,7.89,"2-stop (H -> M -> H) @ L[17,37]","2-stop (H -> H -> M) @ L[19,37]"
+NOR,McLaren,-1.082,"2-stop (H -> M -> H) @ L[15,35]","[15, 35]",HARD -> MEDIUM -> HARD,"[15, 20, 22]",84.723,0.007,46.33,"2-stop (H -> M -> H) @ L[17,37]","2-stop (H -> H -> M) @ L[15,37]"
+LEC,Ferrari,-1.0,"2-stop (H -> H -> M) @ L[17,37]","[17, 37]",HARD -> HARD -> MEDIUM,"[17, 20, 20]",84.824,0.004,7.89,"2-stop (H -> M -> H) @ L[19,39]","2-stop (H -> H -> M) @ L[19,37]"
+PIA,McLaren,-0.916,"2-stop (H -> M -> H) @ L[13,33]","[13, 33]",HARD -> MEDIUM -> HARD,"[13, 20, 24]",84.893,0.022,16.47,"2-stop (H -> H -> M) @ L[23,37]","2-stop (H -> H -> M) @ L[15,37]"
+HAM,Ferrari,-0.9,"2-stop (H -> H -> M) @ L[17,37]","[17, 37]",HARD -> HARD -> MEDIUM,"[17, 20, 20]",84.922,0.004,7.89,"2-stop (H -> M -> H) @ L[19,39]","2-stop (H -> H -> M) @ L[19,37]"
+HAD,Red Bull Racing,-0.817,"2-stop (H -> H -> M) @ L[17,37]","[17, 37]",HARD -> HARD -> MEDIUM,"[17, 20, 20]",85.002,0.004,7.89,"2-stop (H -> M -> H) @ L[19,39]","2-stop (H -> H -> M) @ L[19,37]"
+LAW,Racing Bulls,-0.124,"2-stop (H -> H -> M) @ L[17,37]","[17, 37]",HARD -> HARD -> MEDIUM,"[17, 20, 20]",85.679,0.004,7.89,"2-stop (H -> H -> M) @ L[17,37]","2-stop (H -> H -> M) @ L[19,37]"
+GAS,Alpine,-0.003,"2-stop (H -> M -> H) @ L[19,39]","[19, 39]",HARD -> MEDIUM -> HARD,"[19, 20, 18]",85.714,0.008,77.61,"2-stop (H -> H -> M) @ L[19,37]","2-stop (H -> H -> M) @ L[19,37]"

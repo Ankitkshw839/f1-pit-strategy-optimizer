@@ -1,0 +1,6 @@
+{
+  "model_name": "circuit_bayesian_prior",
+  "comparison_winner": "random_forest",
+  "saved_at_utc": "20261128T094844Z",
+  "versioned_path": "D:\\F1-Pit-Strategy-Optimizer\\artifacts\\models\\versions\\safety_car_winner_20261128T094844Z.joblib"
+}

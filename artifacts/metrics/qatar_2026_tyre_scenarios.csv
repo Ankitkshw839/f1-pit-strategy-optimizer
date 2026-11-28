@@ -1,0 +1,10 @@
+driver,tyre_scenario,best_strategy,expected_time_min,p90_time_min,n_feasible
+ANT,Scenario_A_Optimal_Preservation,"2-stop (M -> M -> H) @ L[17,35]",84.548,85.704,14822
+ANT,Scenario_B_Realistic_Practice_Mileage,"2-stop (H -> H -> M) @ L[17,37]",84.628,85.782,13680
+ANT,Scenario_C_Heavy_Used_Allocation,"2-stop (M -> H -> H) @ L[19,37]",84.827,85.984,3558
+RUS,Scenario_A_Optimal_Preservation,"2-stop (M -> M -> H) @ L[17,35]",84.548,85.704,14822
+RUS,Scenario_B_Realistic_Practice_Mileage,"2-stop (H -> H -> M) @ L[17,37]",84.628,85.782,13680
+RUS,Scenario_C_Heavy_Used_Allocation,"2-stop (M -> H -> H) @ L[19,37]",84.827,85.984,3558
+VER,Scenario_A_Optimal_Preservation,"2-stop (M -> M -> H) @ L[17,35]",84.594,85.751,14822
+VER,Scenario_B_Realistic_Practice_Mileage,"2-stop (H -> H -> M) @ L[17,37]",84.674,85.828,13680
+VER,Scenario_C_Heavy_Used_Allocation,"2-stop (M -> H -> H) @ L[19,37]",84.873,86.031,3558
